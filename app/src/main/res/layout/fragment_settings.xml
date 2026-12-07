@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorPrimaryDark"
+    android:id="@+id/fragment_setting"
+    tools:context=".Fragments.SettingsFragment">
+
+    <LinearLayout
+        android:id="@+id/notif"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/colorPrimaryDark"
+        android:padding="25dp"
+        android:orientation="vertical"
+        tools:context=".ui.notifications.NotificationsFragment">
+
+        <ImageView
+            android:id="@+id/profileIcon"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:layout_marginTop="10dp"
+            android:contentDescription="Profile Icon"
+            android:src="@drawable/account" />
+
+<!--        <TextView-->
+<!--            android:id="@+id/usernameText"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="15dp"-->
+<!--            android:textAlignment="center"-->
+<!--            android:textColor="@color/white"-->
+<!--            android:text="Username"-->
+<!--            android:textSize="20sp"-->
+<!--            android:textStyle="bold" />-->
+        <TextView
+            android:id="@+id/emailText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:text="Email"
+            android:textSize="16sp" />
+
+<!--        <Button-->
+<!--            android:id="@+id/profileButton"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="50dp"-->
+<!--            android:background="@drawable/rounded_button_pintasan"-->
+<!--            android:text="Profile Akun"-->
+<!--            android:textSize="16sp" />-->
+
+        <Button
+            android:id="@+id/communityButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:background="@drawable/rounded_button_pintasan"
+            android:text="Komunitas"
+            android:textSize="16sp" />
+
+
+        <Button
+            android:id="@+id/logoutButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:textColor="@color/white"
+            android:background="@drawable/rounded_button_logout"
+            android:text="Log Out"
+            android:textSize="16sp"/>
+    </LinearLayout>
+
+</FrameLayout>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "780703664978",
+    "project_id": "focused-history-401208",
+    "storage_bucket": "focused-history-401208.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:780703664978:android:b3fb2233b209c746bc888b",
+        "android_client_info": {
+          "package_name": "com.example.sekaone"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "780703664978-abv73s5dco40rv4n84mbhspbgkjqs4hr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sekaone",
+            "certificate_hash": "832196d528329ce25873f9b08d23d123844718fa"
+          }
+        },
+        {
+          "client_id": "780703664978-pfo72v3sp0jvjbqqpfp3pcrb4ug33s82.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDl5vRsP19QLrsDM--zxaLQbaYLyQ15gwQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "780703664978-pfo72v3sp0jvjbqqpfp3pcrb4ug33s82.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
